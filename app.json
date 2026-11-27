@@ -1,7 +1,7 @@
 {
   "id": "watcharr",
-  "recipe": "watcharr-v1",
-  "version": "4.4.0.1",
+  "recipe": "watcharr-v2",
+  "version": "4.4.0.2",
   "publisher": "Lu Yifei",
   "help": "https://github.com/LuYifei-TOS-Apps/tos-watcharr#readme",
   "official": "https://watcharr.app/",
@@ -13,21 +13,21 @@
       "auth": "sbondCo and contributors",
       "descript": "Track films and TV shows, rate watched titles and organise your watchlist with tags.",
       "important": "Open port 19191 on a trusted network and create the administrator on first launch.",
-      "release_note": "Initial TOS package for Watcharr 4.4.0."
+      "release_note": "Run first-start initialization and the application as non-root users."
     },
     "zh-cn": {
       "name": "Watcharr",
       "auth": "sbondCo 与贡献者",
       "descript": "记录电影和剧集的观看进度及评分，并用标签整理片单。",
       "important": "请在可信网络使用 19191 端口，首次打开后创建管理员。",
-      "release_note": "首次发布 Watcharr 4.4.0 的 TOS 安装包。"
+      "release_note": "首次初始化和应用服务均以非 root 用户运行。"
     },
     "zh-hk": {
       "name": "Watcharr",
       "auth": "sbondCo 與貢獻者",
       "descript": "記錄電影和劇集的觀看進度及評分，並用標籤整理片單。",
       "important": "請於可信網絡使用 19191 連接埠，首次開啟後建立管理員。",
-      "release_note": "首次發佈 Watcharr 4.4.0 的 TOS 安裝套件。"
+      "release_note": "首次初始化和應用服務均以非 root 使用者執行。"
     }
   }
 }
